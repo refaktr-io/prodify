@@ -1,6 +1,6 @@
 # Runs inside the site owner's account (see app.py). Everything is pinned:
 # this image is pulled by stacks in other accounts, so builds must be reproducible.
-FROM public.ecr.aws/lambda/python:3.14-arm64@sha256:4f7579c9c34916dc01053e97d2476a29e1970d5320ce0a71dfc1ac8582828851
+FROM public.ecr.aws/lambda/python:3.15-arm64@sha256:37b8f6022de71e3a0484d30fa46fad031ea838106fa126b694e2b4f87e491d6e
 
 ARG NODE_VERSION=22.23.2
 ARG BUN_VERSION=1.4.2
